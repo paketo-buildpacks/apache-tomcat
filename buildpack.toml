@@ -101,23 +101,6 @@ api = "0.7"
       uri = "https://www.apache.org/licenses/"
 
   [[metadata.dependencies]]
-    checksum = "sha256:a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79"
-    cpe = "cpe:2.3:a:apache:tomcat:10.1.61:*:*:*:*:*:*:*"
-    id = "tomcat"
-    name = "Apache Tomcat"
-    purl = "pkg:generic/apache-tomcat@10.1.61?checksum=a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79&download_url=https://downloads.apache.org/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
-    sha256 = "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79"
-    source = "https://downloads.apache.org/tomcat/tomcat-10/v10.1.61/src/apache-tomcat-10.1.61-src.tar.gz"
-    source-checksum = "sha256:ad9d194627f3a6b101e968d0e74d3f80e8f499e6a0db67bce39c16bbbeaef415"
-    stacks = ["*"]
-    uri = "https://downloads.apache.org/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
-    version = "10.1.61"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://www.apache.org/licenses/"
-
-  [[metadata.dependencies]]
     checksum = "sha256:c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf"
     cpe = "cpe:2.3:a:apache:tomcat:10.1.62:*:*:*:*:*:*:*"
     id = "tomcat"
@@ -129,6 +112,23 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://downloads.apache.org/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz"
     version = "10.1.62"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://www.apache.org/licenses/"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a"
+    cpe = "cpe:2.3:a:apache:tomcat:10.1.63:*:*:*:*:*:*:*"
+    id = "tomcat"
+    name = "Apache Tomcat"
+    purl = "pkg:generic/apache-tomcat@10.1.63?checksum=3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a&download_url=https://downloads.apache.org/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz"
+    sha256 = "3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a"
+    source = "https://downloads.apache.org/tomcat/tomcat-10/v10.1.63/src/apache-tomcat-10.1.63-src.tar.gz"
+    source-checksum = "sha256:8702e531503ab5bdce3cb156ccf4fee5768972d5c4961ab3172d9f33668b4373"
+    stacks = ["*"]
+    uri = "https://downloads.apache.org/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz"
+    version = "10.1.63"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
