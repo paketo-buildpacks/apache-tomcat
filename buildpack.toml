@@ -24,6 +24,12 @@ api = "0.7"
 
   [[metadata.configurations]]
     build = true
+    default = "https://archive.apache.org/dist"
+    description = "the mirror to download Tomcat from once downloads.apache.org no longer serves its version"
+    name = "BP_DEPENDENCY_FALLBACK_MIRROR_DOWNLOADS_APACHE_ORG"
+
+  [[metadata.configurations]]
+    build = true
     description = "the application context path"
     name = "BP_TOMCAT_CONTEXT_PATH"
 
